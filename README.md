@@ -227,3 +227,30 @@ runs is attributable to the manipulation and not to the measure.
 Connectome models: [flyvis](https://github.com/TuragaLab/flyvis), Lappalainen et
 al., *Connectome-constrained networks predict neural activity across the fly
 visual system*, Nature (2024).
+
+## How this was made
+
+The experiments, the code, the figures and this text were produced by Claude
+(Anthropic) across an interactive session. The repository owner set the questions,
+decided what was worth running and what to stop running, ran part of the compute,
+and is responsible for what is claimed here.
+
+The corrections in `docs/LOG.md` came from two directions. The z-scoring bug that
+invalidated the first noise-axis result, and the SPD test that passed on a
+rank-27-of-65 covariance, were caught inside the session that produced them. The
+pseudo-replication in sections 5 and 6, the asymmetric standard-deviation
+comparison, and the unnamed rule behind the combined correlation were caught by a
+separate Claude session that was handed the finished repository, given no prior
+context, and asked to recompute every number independently. That session also
+withdrew one of its own numbers after finding its basis inconsistent with the
+reanalysis it had just argued for, and a miscount introduced while fixing one of
+its findings was caught on the pass after that.
+
+The point of recording that is not that the process was clean. It was not. Five
+claims from earlier versions were withdrawn or deflated: the original noise-axis
+dissociation and a "leading indicator" reading before this repository was
+public, and the per-dose test count, the standard-deviation comparison and the
+ten-of-ten specificity framing after it was. The point is that every number here
+was recomputed at least twice by sessions that did not share context, the
+scripts and CSVs are included so a third party can do it again, and the
+disagreements are in `docs/LOG.md` rather than edited out of it.
