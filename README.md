@@ -231,7 +231,7 @@ visual system*, Nature (2024).
 ## How this was made
 
 The experiments, the code, the figures and this text were produced by Claude
-(Anthropic) across an interactive session. The repository owner set the questions,
+(Anthropic; model: Claude Opus 5) across an interactive session. The repository owner set the questions,
 decided what was worth running and what to stop running, ran part of the compute,
 and is responsible for what is claimed here.
 
